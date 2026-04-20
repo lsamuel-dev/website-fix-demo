@@ -1,0 +1,130 @@
+<!-- Plumbers Version -->
+
+<div class="demo-box">
+  <div class="demo-label">Before</div>
+  <div class="demo-content">
+    <div class="bad-sample">
+      <h4>ABC Plumbing</h4>
+      <p>We offer plumbing services in the area and have years of experience helping customers with different needs and projects.</p>
+      <p style="font-size:0.85rem; color:#666;">No clear call button. Hard to find phone number. Weak urgency.</p>
+      <span class="bad-button">CONTACT</span>
+    </div>
+  </div>
+</div>
+
+<div class="demo-box">
+  <div class="demo-label">After</div>
+  <div class="demo-content">
+    <div class="good-sample">
+      <h4>Need a Plumber Fast?</h4>
+      <p>Emergency plumbing services available. Quick response. Clear pricing. Easy to reach.</p>
+      <a href="#contact" class="good-button">Call Now for Fast Service</a>
+    </div>
+  </div>
+</div>
+
+<!-- HVAC Version -->
+
+<div class="demo-box">
+  <div class="demo-label">Before</div>
+  <div class="demo-content">
+    <div class="bad-sample">
+      <h4>CoolAir HVAC</h4>
+      <p>We provide heating and cooling services for residential and commercial customers in multiple areas.</p>
+      <p style="font-size:0.85rem; color:#666;">No urgency. Hard to act quickly. Weak mobile layout.</p>
+      <span class="bad-button">LEARN MORE</span>
+    </div>
+  </div>
+</div>
+
+<div class="demo-box">
+  <div class="demo-label">After</div>
+  <div class="demo-content">
+    <div class="good-sample">
+      <h4>AC Not Working?</h4>
+      <p>Fast HVAC repair when you need it most. Same-day service available. Easy scheduling.</p>
+      <a href="#contact" class="good-button">Get Fast AC Repair</a>
+    </div>
+  </div>
+</div>
+
+<!-- Roofing Version -->
+
+<div class="demo-box">
+  <div class="demo-label">Before</div>
+  <div class="demo-content">
+    <div class="bad-sample">
+      <h4>TopLine Roofing</h4>
+      <p>We specialize in roofing services and offer different solutions for residential and commercial clients.</p>
+      <p style="font-size:0.85rem; color:#666;">No trust signals. Weak CTA. Too generic.</p>
+      <span class="bad-button">CONTACT US</span>
+    </div>
+  </div>
+</div>
+
+<div class="demo-box">
+  <div class="demo-label">After</div>
+  <div class="demo-content">
+    <div class="good-sample">
+      <h4>Roof Damage? Get a Free Estimate</h4>
+      <p>Trusted local roofing services. Fast inspections. Clear quotes. Built to last.</p>
+      <a href="#contact" class="good-button">Request Free Estimate</a>
+    </div>
+  </div>
+</div>
+
+<!-- Landscaping Version -->
+
+<div class="demo-box">
+  <div class="demo-label">Before</div>
+  <div class="demo-content">
+    <div class="bad-sample">
+      <h4>GreenScape Landscaping</h4>
+      <p>We offer landscaping services including lawn care, design, and maintenance for homes and businesses.</p>
+      <p style="font-size:0.85rem; color:#666;">Doesn't reflect visual quality. Bland presentation.</p>
+      <span class="bad-button">SERVICES</span>
+    </div>
+  </div>
+</div>
+
+<div class="demo-box">
+  <div class="demo-label">After</div>
+  <div class="demo-content">
+    <div class="good-sample">
+      <h4>Make Your Yard Stand Out</h4>
+      <p>Professional landscaping that improves curb appeal and property value. Clean, reliable service.</p>
+      <a href="#contact" class="good-button">Get a Free Quote</a>
+    </div>
+  </div>
+</div>
+
+<!-- Cleaning Service Version -->
+
+<div class="demo-box">
+  <div class="demo-label">Before</div>
+  <div class="demo-content">
+    <div class="bad-sample">
+      <h4>CleanCo Services</h4>
+      <p>We provide cleaning services for homes and offices with flexible scheduling and professional staff.</p>
+      <p style="font-size:0.85rem; color:#666;">No trust. No clear next step. Feels generic.</p>
+      <span class="bad-button">BOOK</span>
+    </div>
+  </div>
+</div>
+
+<div class="demo-box">
+  <div class="demo-label">After</div>
+  <div class="demo-content">
+    <div class="good-sample">
+      <h4>Reliable Cleaning You Can Trust</h4>
+      <p>Consistent, detail-focused cleaning for homes and offices. Flexible scheduling available.</p>
+      <a href="#contact" class="good-button">Book a Cleaning</a>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
