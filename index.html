@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thomas Christian Studio | Website Fixes for Small Businesses</title>
+  <meta
+    name="description"
+    content="Thomas Christian Studio helps small businesses get more calls with mobile fixes, cleaner layouts, and stronger call-to-action placement."
+  />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      background: #f7f4ef;
+      color: #1f1f1f;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+    }
+
+    .topbar {
+      background: #1f1f1f;
+      color: #f7f4ef;
+      padding: 14px 0;
+      font-size: 0.95rem;
+    }
+
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .top-cta {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 10px;
+      background: #b68c52;
+      color: #ffffff;
+      font-weight: 700;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .top-cta:hover,
+    .btn:hover,
+    .contact-chip:hover {
+      transform: translateY(-1px);
+      opacity: 0.95;
+    }
+
+    .hero {
+      padding: 72px 0 56px;
+      background: linear-gradient(180deg, #f7f4ef 0%, #efe7da 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #e8dcc7;
+      color: #5b4526;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.7rem);
+      line-height: 1.1;
+      margin: 0 0 16px;
+      color: #1f1f1f;
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      max-width: 650px;
+      margin: 0 0 24px;
+      color: #3c3c3c;
+    }
+
+    .hero-card {
+      background: #ffffff;
+      border: 1px solid #e5dccf;
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: 0 16px 40px rgba(31, 31, 31, 0.08);
+    }
+
+    .hero-card h3 {
+      margin-top: 0;
+      margin-bottom: 14px;
+      font-size: 1.25rem;
+    }
+
+    .hero-card ul {
+      padding-left: 18px;
+      margin: 0;
+    }
+
+    .hero-card li {
+      margin-bottom: 10px;
+      color: #444;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .btn-primary {
+      background: #1f1f1f;
+      color: #f7f4ef;
+    }
+
+    .btn-secondary {
+      background: #b68c52;
+      color: #ffffff;
+    }
+
+    section {
+      padding: 64px 0;
+    }
+
+    .section-title {
+      font-size: clamp(1.7rem, 4vw, 2.6rem);
+      line-height: 1.15;
+      margin: 0 0 14px;
+      text-align: center;
+    }
+
+    .section-subtitle {
+      max-width: 760px;
+      margin: 0 auto 36px;
+      text-align: center;
+      color: #4d4d4d;
+      font-size: 1.03rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e5dccf;
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(31, 31, 31, 0.05);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 1.18rem;
+    }
+
+    .card p {
+      margin-bottom: 0;
+      color: #4b4b4b;
+    }
+
+    .soft {
+      background: #fcfaf7;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .service-item {
+      background: #ffffff;
+      border-left: 5px solid #b68c52;
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(31, 31, 31, 0.05);
+    }
+
+    .service-item h3 {
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+
+    .service-item p {
+      margin: 0;
+      color: #4b4b4b;
+    }
+
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 10px;
+    }
+
+    .demo-box {
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid #dfd5c7;
+      background: #fff;
+      box-shadow: 0 8px 24px rgba(31, 31, 31, 0.05);
+    }
+
+    .demo-label {
+      padding: 14px 18px;
+      font-weight: 700;
+      background: #1f1f1f;
+      color: #f7f4ef;
+    }
+
+    .demo-content {
+      padding: 20px;
+      min-height: 230px;
+    }
+
+    .bad-sample,
+    .good-sample {
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .bad-sample {
+      background: #f5f5f5;
+      border: 1px dashed #999;
+    }
+
+    .bad-sample h4,
+    .good-sample h4 {
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+
+    .bad-button,
+    .good-button {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+    }
+
+    .bad-button {
+      background: #d8d8d8;
+      color: #444;
+      font-size: 0.8rem;
+    }
+
+    .good-sample {
+      background: #f9f3ea;
+      border: 1px solid #d9c1a0;
+    }
+
+    .good-button {
+      background: #1f1f1f;
+      color: #f7f4ef;
+      font-size: 1rem;
+    }
+
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .price-card {
+      background: #fff;
+      border: 1px solid #e5dccf;
+      border-radius: 20px;
+      padding: 26px;
+      box-shadow: 0 10px 26px rgba(31, 31, 31, 0.05);
+    }
+
+    .price-card.featured {
+      border: 2px solid #b68c52;
+      transform: translateY(-4px);
+    }
+
+    .price-card h3 {
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+
+    .price {
+      font-size: 2rem;
+      font-weight: 700;
+      margin: 10px 0 16px;
+      color: #1f1f1f;
+    }
+
+    .price-card ul {
+      padding-left: 18px;
+      color: #444;
+      margin-bottom: 24px;
+    }
+
+    .about-box,
+    .cta-box {
+      background: #1f1f1f;
+      color: #f7f4ef;
+      border-radius: 24px;
+      padding: 36px;
+      box-shadow: 0 14px 36px rgba(31, 31, 31, 0.12);
+      text-align: center;
+    }
+
+    .about-box p,
+    .cta-box p {
+      color: #ece4d7;
+      margin-bottom: 0;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 24px;
+      justify-content: center;
+    }
+
+    .contact-chip {
+      display: inline-block;
+      padding: 12px 16px;
+      background: #b68c52;
+      color: #fff;
+      border-radius: 12px;
+      font-weight: 700;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .contact-note {
+      margin-top: 14px;
+      font-size: 1rem;
+      color: #d8ccb9;
+    }
+
+    footer {
+      padding: 30px 0 50px;
+      text-align: center;
+      color: #666;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .grid-3,
+      .services-grid,
+      .demo-grid,
+      .price-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 56px;
+      }
+
+      .price-card.featured {
+        transform: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .topbar .container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .hero-card,
+      .card,
+      .service-item,
+      .price-card,
+      .about-box,
+      .cta-box {
+        padding: 22px;
+      }
+
+      .btn,
+      .top-cta {
+        width: 100%;
+        text-align: center;
+      }
+
+      .button-row,
+      .contact-links {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <div class="brand">Thomas Christian Studio</div>
+      <a href="#contact" class="top-cta">Get a Quick Review</a>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Practical website help for local businesses</div>
+        <h1>I Help Small Businesses Fix Website Issues That Cost Them Calls</h1>
+        <p>
+          I work with small businesses that need simple, useful improvements without
+          the confusion or inflated pricing. If your site is hard to use on mobile,
+          missing clear call-to-action buttons, or feels outdated, I can help clean it up fast.
+        </p>
+        <p>
+          Thomas Christian Studio is built on a simple idea: business owners deserve
+          honest help, clear communication, and fixes that make sense.
+        </p>
+        <div class="button-row">
+          <a href="#contact" class="btn btn-primary">Get a Quick Review</a>
+          <a href="#pricing" class="btn btn-secondary">See Services & Pricing</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>What I can fix quickly</h3>
+        <ul>
+          <li>Layout issues that make your site feel messy or hard to read</li>
+          <li>Mobile problems that frustrate visitors on phones</li>
+          <li>Weak or missing call-to-action buttons</li>
+          <li>Pages that need a cleaner, more trustworthy look</li>
+          <li>Simple website updates that help customers contact you faster</li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h2 class="section-title">Why business owners reach out</h2>
+      <p class="section-subtitle">
+        Most small business websites do not need a giant rebuild on day one.
+        They need practical fixes that make the site easier to use and easier to trust.
+      </p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Mobile problems</h3>
+          <p>Your site may look fine on a laptop but feel broken, cramped, or confusing on a phone.</p>
+        </div>
+        <div class="card">
+          <h3>Weak call-to-action</h3>
+          <p>If visitors do not know exactly what to do next, you can lose calls without even realizing it.</p>
+        </div>
+        <div class="card">
+          <h3>Outdated presentation</h3>
+          <p>An older layout can make a good business look less credible than it really is.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="services">
+    <div class="container">
+      <h2 class="section-title">Services</h2>
+      <p class="section-subtitle">
+        I focus on small, high-value improvements first. That makes it easier for a business owner
+        to get help without committing to a full redesign right away.
+      </p>
+      <div class="services-grid">
+        <div class="service-item">
+          <h3>Editing Existing Sites Quickly</h3>
+          <p>I update text, buttons, spacing, sections, and key page elements so your site feels cleaner and easier to use.</p>
+        </div>
+        <div class="service-item">
+          <h3>Fixing Layout Issues</h3>
+          <p>I improve alignment, spacing, content flow, and readability so the page feels more professional at a glance.</p>
+        </div>
+        <div class="service-item">
+          <h3>Mobile Responsiveness</h3>
+          <p>I make sure your site works better on phones, where many customers first decide whether to call or leave.</p>
+        </div>
+        <div class="service-item">
+          <h3>CTA Placement</h3>
+          <p>I strengthen your call buttons and contact flow so visitors know exactly what step to take next.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2 class="section-title">Simple before-and-after example</h2>
+      <p class="section-subtitle">
+  Here’s a quick example of the kind of improvement I typically make for small businesses in your space — simple changes that make it easier for customers to call or take action.
+</p>
+      <div class="demo-grid">
+<div class="demo-box">
+  <div class="demo-label">Before</div>
+  <div class="demo-content">
+    <div class="bad-sample">
+      <h4>CleanCo Services</h4>
+      <p>We provide cleaning services for homes and offices with flexible scheduling and professional staff.</p>
+      <p style="font-size:0.85rem; color:#666;">No trust. No clear next step. Feels generic.</p>
+      <span class="bad-button">BOOK</span>
+    </div>
+  </div>
+</div>
+
+<div class="demo-box">
+  <div class="demo-label">After</div>
+  <div class="demo-content">
+    <div class="good-sample">
+      <h4>Reliable Cleaning You Can Trust</h4>
+      <p>Consistent, detail-focused cleaning for homes and offices. Flexible scheduling available.</p>
+      <a href="#contact" class="good-button">Book a Cleaning</a>
+    </div>
+  </div>
+</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="pricing">
+    <div class="container">
+      <h2 class="section-title">Simple pricing</h2>
+<p class="section-subtitle">
+  Start with a small fix, see the difference, and expand only if it makes sense for your business.
+</p>
+      <div class="price-grid">
+        <div class="price-card">
+  <h3>Quick Fix</h3>
+  <div class="price">$50–$100</div>
+  <ul>
+    <li>Fix layout or spacing issues</li>
+    <li>Improve or add call-to-action buttons</li>
+    <li>Basic mobile adjustments</li>
+  </ul>
+  <a href="#contact" class="btn btn-primary">Start with a Quick Fix</a>
+</div>
+
+        <div class="price-card featured">
+  <h3>Page Improvement</h3>
+  <div class="price">$150–$300</div>
+  <ul>
+    <li>Cleaner, more professional layout</li>
+    <li>Mobile-friendly experience</li>
+    <li>Stronger call-to-action placement</li>
+  </ul>
+  <a href="#contact" class="btn btn-secondary">Request a Page Review</a>
+</div>
+
+        <div class="price-card">
+  <h3>Site Refresh</h3>
+  <div class="price">$300–$500</div>
+  <ul>
+    <li>Simple, clean site structure</li>
+    <li>Clear messaging and flow</li>
+    <li>Mobile-first design</li>
+  </ul>
+  <a href="#contact" class="btn btn-primary">Ask About a Refresh</a>
+</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="about-box">
+        <h2 style="margin-top: 0; margin-bottom: 16px;">Why Thomas Christian Studio</h2>
+        <p>
+          I bring a practical, personal approach to simple business websites. I know many owners are busy,
+          cautious, and tired of confusing pitches. My goal is to make this easy: identify a problem,
+          explain it clearly, fix it cleanly, and help your business look stronger online.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta-box">
+        <h2 style="margin-top: 0; margin-bottom: 14px; font-size: clamp(1.8rem, 4vw, 2.7rem);">
+          Want me to take a quick look at your site?
+        </h2>
+        <p>
+          Send me your website and I’ll take a quick look and tell you what I’d fix.
+        </p>
+
+        <div class="contact-links">
+          <a class="contact-chip" href="sms:14153285965">Text Me Your Site</a>
+          <a class="contact-chip" href="mailto:lsamuel1962@gmail.com?subject=Website%20Review">Email Me Your Site</a>
+        </div>
+        <p class="contact-note">I’ll take a quick look and tell you what I’d fix.</p>
+        </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © 2026 Thomas Christian Studio. Honest website help for small businesses.
+    </div>
+  </footer>
+</body>
+</html>
